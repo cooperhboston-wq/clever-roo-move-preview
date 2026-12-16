@@ -1,4 +1,4 @@
-const PREFIX='roo-move-', CACHE=PREFIX+'0.9.0';
+const PREFIX='roo-move-', CACHE=PREFIX+'0.9.1';
 const shell=['./index.html','./manifest.webmanifest','./assets/rooey-companion.webp'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(shell))));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
