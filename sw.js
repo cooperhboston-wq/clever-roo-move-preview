@@ -1,4 +1,4 @@
-const PREFIX='roo-move-', CACHE=PREFIX+'0.17.0';
+const PREFIX='roo-move-', CACHE=PREFIX+'0.17.1';
 const shell=['./index.html','./manifest.webmanifest','./assets/rooey-companion.webp',
  './assets/characters/adam-face.webp',
  './assets/characters/adam.bin',
